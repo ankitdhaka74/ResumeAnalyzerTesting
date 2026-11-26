@@ -1,0 +1,11 @@
+
+cd ~/ResumeAnalyzerTesting
+printf '%s\n' \
+'<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">' \
+'<suite name="Resume Analyzer Test Suite">' \
+'  <test name="Homepage Tests">' \
+'    <classes>' \
+'      <class name="tests.HomePageTest"/>' \
+'    </classes>' \
+'  </test>' \
+'</suite>' > testng.xml
